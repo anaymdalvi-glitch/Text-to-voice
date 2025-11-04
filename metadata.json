@@ -1,0 +1,7 @@
+{
+  "name": "Gemini AI Text-to-Speech Studio",
+  "description": "A powerful web application to convert text into high-quality speech using Google's Gemini API. Features include multiple languages (English, Hindi, Marathi), various voice styles (including emulated Indian and kids voices), different tones (storytelling, teaching), and an option to download the generated audio as a WAV file.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
